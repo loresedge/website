@@ -14,7 +14,7 @@
     "keyboard_navigation": {
       "supported": true,
       "visible_focus": true,
-      "tab_order": ["nav-links", "start", "performance", "faq", "talk"]
+      "tab_order": ["nav-links", "faq", "performance", "start", "talk"]
     },
     "screen_reader": {
       "headings_structure": {
