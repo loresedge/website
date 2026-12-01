@@ -4,7 +4,8 @@
     "landmarks": {
       "banner": ".site-header",
       "main": ".hero",
-      "contentinfo": ".site-footer"
+      "contentinfo": ".site-footer",
+      "faq_main": ".faq-main"
     },
     "aria_labels": {
       "navigation": "Primary navigation",
@@ -13,7 +14,7 @@
     "keyboard_navigation": {
       "supported": true,
       "visible_focus": true,
-      "tab_order": ["nav-links", "start", "performance", "talk"]
+      "tab_order": ["nav-links", "start", "performance", "faq", "talk"]
     },
     "screen_reader": {
       "headings_structure": {
