@@ -409,7 +409,9 @@ body {
   line-height: 1.5;
 
   color: var(--color-text);
-  text-align: center;
+  text-align: justify;
+  -webkit-hyphens: auto;
+  hyphens: auto;
 
   overflow-wrap: break-word;
   word-wrap: break-word;

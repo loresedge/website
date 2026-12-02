@@ -10,7 +10,7 @@
 ## Key facts
 
 - Minimum starting balance: $500.
-- Performance fee: 33.33% of eligible net profits above the High-Water Mark.
+- Performance fee: 30% of eligible net profits above the High-Water Mark.
 - No entry fees and no monthly subscriptions.
 - Capital stays in the client's own Global Prime brokerage account.
 - Clients can stop copy trading at any time.
