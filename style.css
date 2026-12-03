@@ -252,10 +252,15 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 12px;
   margin: 0 0 1.15rem;
+  scroll-margin-top: 7rem;
 }
 
 .faq-item:last-child {
   margin-bottom: 0;
+}
+
+.faq-item:target {
+  border-color: rgba(255, 255, 255, 0.35);
 }
 
 .faq-question {
@@ -339,6 +344,17 @@ body {
 
 .faq-answer p:last-child {
   margin-bottom: 0;
+}
+
+.faq-answer a {
+  color: var(--color-text);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.faq-answer a:hover,
+.faq-answer a:focus-visible {
+  color: #cccccc;
 }
 
 .faq-answer h3 {
