@@ -265,7 +265,7 @@ body {
 
 .faq-question {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
   gap: 1.25rem;
 
@@ -469,27 +469,30 @@ body {
 @media (max-width: 767px) {
   .site-header {
     position: sticky;
-    flex-wrap: wrap;
-    gap: 0.5rem var(--space-sm);
-    padding: var(--space-md) var(--space-sm);
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.25rem 1rem;
   }
 
   .logo-lores {
-    font-size: var(--logo-size-mobile);
+    font-size: 1.25rem;
   }
 
   .logo-edge {
-    font-size: 0.8rem;
+    font-size: 0.75rem;
   }
 
   .site-nav {
-    margin-left: auto;
-    flex-wrap: wrap;
-    gap: 0.7rem;
+    width: 100%;
+    justify-content: center;
+    margin-left: 0;
+    gap: 0.75rem;
   }
 
   .site-nav a {
-    font-size: 0.8rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.02em;
   }
 
   .hero-container {
@@ -497,9 +500,9 @@ body {
   }
 
   .hero {
-    padding: clamp(3rem, 20vh, 10rem) var(--space-md) var(--space-lg);
-    min-height: calc(100vh - 4.75rem);
-    min-height: calc(100svh - 4.75rem);
+    padding: clamp(2rem, 15vh, 8rem) var(--space-md) var(--space-lg);
+    min-height: calc(100vh - 8.5rem);
+    min-height: calc(100svh - 8.5rem);
     background-position: 40% center;
   }
 
@@ -695,8 +698,9 @@ a:focus-visible {
 
 .header-brand {
   display: flex;
-  align-items: baseline;
-  gap: var(--space-md);
+  flex-direction: column;
+  align-items: center;
+  gap: 0.1rem;
 }
 
 .lang-menu {
@@ -788,7 +792,7 @@ a:focus-visible {
 
 @media (max-width: 767px) {
   .header-brand {
-    gap: var(--space-sm);
+    gap: 0;
   }
 
   .lang-menu summary {
