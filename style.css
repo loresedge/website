@@ -402,10 +402,7 @@ body {
   background: rgba(255, 255, 255, 0.5);
 }
 
-.faq-answer li strong {
-  color: var(--color-text);
-  font-weight: 600;
-}
+
 
 /* Footer and legal disclosure */
 
