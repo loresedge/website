@@ -37,21 +37,26 @@
         letter-spacing: normal;
       }
 
-      .hero-headline {
-        text-align: right;
-      }
-
+      /* Hero section uses EN layout (LTR) */
       .hero {
-        background-position: 60% 50%;
+        text-align: left;
+        direction: ltr;
+        background-position: 40% 50%;
       }
 
       .hero::before {
         background: linear-gradient(
-          270deg,
+          90deg,
           rgba(0, 0, 0, 0.45) 0%,
           rgba(0, 0, 0, 0.15) 45%,
           rgba(0, 0, 0, 0.35) 100%
         );
+      }
+
+      .hero-headline {
+        text-align: left;
+        direction: ltr;
+        line-height: 1.1;
       }
 
       .legal {
@@ -60,7 +65,7 @@
 
       @media (max-width: 1023px) {
         .hero {
-          background-position: 60% center;
+          background-position: 40% center;
         }
       }
     </style>
@@ -187,7 +192,7 @@
         <section class="hero" aria-label="استراتيجية التداول الخاصة بـ Lores Edge">
             <h1 class="hero-headline">
                 <a href="https://api.fmgppartners.com/api/v1/unique-visits?refcode=103659" target="_blank" rel="noopener noreferrer">
-                    ميزتك<br>في الأسواق<br>المالية
+                    ميزتك<br>في الأسواق المالية
                 </a>
             </h1>
         </section>
