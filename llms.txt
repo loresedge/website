@@ -1,11 +1,30 @@
 # Lores Edge
 
-> Lores Edge is a proprietary FOREX and Gold copy trading strategy with performance-based fees and High-Water Mark protection.
+> Lores Edge is a proprietary FOREX and Gold copy trading strategy with performance-based fees and High-Water Mark protection. Available in 14 languages.
 
 ## Pages
 
 - [Home](https://loresedge.com/): proprietary FOREX and Gold copy trading strategy, performance-based fees and how to start.
 - [FAQ](https://loresedge.com/faq.html): copy trading fees, High-Water Mark, minimum balance, account ownership and how to stop copy trading.
+
+## Languages
+
+The site and its FAQ are available in 14 languages:
+
+- [English](https://loresedge.com/) · [FAQ](https://loresedge.com/faq.html)
+- [العربية (Arabic)](https://loresedge.com/ar/) · [FAQ](https://loresedge.com/ar/faq.html)
+- [বাংলা (Bengali)](https://loresedge.com/bn/) · [FAQ](https://loresedge.com/bn/faq.html)
+- [Español (Spanish)](https://loresedge.com/es/) · [FAQ](https://loresedge.com/es/faq.html)
+- [Français (French)](https://loresedge.com/fr/) · [FAQ](https://loresedge.com/fr/faq.html)
+- [हिन्दी (Hindi)](https://loresedge.com/hi/) · [FAQ](https://loresedge.com/hi/faq.html)
+- [Bahasa Indonesia (Indonesian)](https://loresedge.com/id/) · [FAQ](https://loresedge.com/id/faq.html)
+- [Italiano (Italian)](https://loresedge.com/it/) · [FAQ](https://loresedge.com/it/faq.html)
+- [日本語 (Japanese)](https://loresedge.com/ja/) · [FAQ](https://loresedge.com/ja/faq.html)
+- [한국어 (Korean)](https://loresedge.com/ko/) · [FAQ](https://loresedge.com/ko/faq.html)
+- [Português (Portuguese)](https://loresedge.com/pt/) · [FAQ](https://loresedge.com/pt/faq.html)
+- [Русский (Russian)](https://loresedge.com/ru/) · [FAQ](https://loresedge.com/ru/faq.html)
+- [اردو (Urdu)](https://loresedge.com/ur/) · [FAQ](https://loresedge.com/ur/faq.html)
+- [中文 (Chinese)](https://loresedge.com/zh/) · [FAQ](https://loresedge.com/zh/faq.html)
 
 ## Key facts
 
