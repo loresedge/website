@@ -581,6 +581,7 @@ body {
 
   .hero-headline {
     font-size: 1.55rem;
+    margin-top: -60px;
   }
 
   .faq-main {
