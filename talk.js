@@ -15,10 +15,40 @@
   if (!window.fetch || !window.FormData || !window.URLSearchParams) return;
 
   var button = form.querySelector('.talk-submit');
+  var email = form.querySelector('#email');
   var sending = false;
+
+  // Common disposable/temporary email providers.
+  var DISPOSABLE = (
+    'mailinator.com mailinator.net guerrillamail.com guerrillamail.net guerrillamail.org ' +
+    'guerrillamail.biz guerrillamail.de guerrillamailblock.com grr.la sharklasers.com ' +
+    '10minutemail.com 10minutemail.net tempmail.com tempmail.net temp-mail.org tempmailo.com ' +
+    'tempail.com throwawaymail.com yopmail.com yopmail.fr yopmail.net getnada.com nada.email ' +
+    'dispostable.com trashmail.com trashmail.net maildrop.cc fakeinbox.com mintemail.com ' +
+    'mytemp.email spam4.me pokemail.net spamfree24.org tempr.email discard.email discardmail.com ' +
+    'discardmail.de emailondeck.com moakt.com 1secmail.com 1secmail.net 1secmail.org mailnesia.com ' +
+    'mailcatch.com inboxkitten.com mailsac.com harakirimail.com burnermail.io tempinbox.com ' +
+    'spoofmail.de mohmal.com emailfake.com generator.email smailpro.com'
+  ).split(' ');
+
+  if (email) {
+    email.addEventListener('input', function () {
+      email.setCustomValidity('');
+    });
+  }
 
   form.addEventListener('submit', function (event) {
     if (sending) {
+      event.preventDefault();
+      return;
+    }
+
+    if (email && isDisposable(email.value)) {
+      email.setCustomValidity(
+        email.getAttribute('data-disposable-error') ||
+        'Please use a permanent email address.'
+      );
+      email.reportValidity();
       event.preventDefault();
       return;
     }
@@ -59,6 +89,11 @@
         }
       });
   });
+
+  function isDisposable(value) {
+    var domain = String(value).split('@').pop().toLowerCase();
+    return DISPOSABLE.indexOf(domain) !== -1;
+  }
 
   function showSent() {
     // #sent is what the CSS uses (:target) to reveal the confirmation banner.

@@ -64,6 +64,7 @@
     <meta name="twitter:title" content="যোগাযোগ | Lores Edge">
     <meta name="twitter:description" content="সহায়তা, অংশীদারিত্ব বা প্রেস জিজ্ঞাসার জন্য Lores Edge-এর সাথে যোগাযোগ করুন। ফর্ম পূরণ করুন বা সরাসরি talk@loresedge.com-এ লিখুন।">
     <meta name="twitter:image" content="https://loresedge.com/images/og-cover.jpg">
+    <meta name="twitter:image:alt" content="Lores Edge">
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="../images/favicon.png">
     <!-- Google Analytics -->
@@ -127,18 +128,18 @@
                 <div class="form-row">
                     <div class="form-group">
                         <label for="name">নাম</label>
-                        <input type="text" id="name" name="name" required autocomplete="name">
+                        <input type="text" id="name" name="name" maxlength="100" required autocomplete="name">
                     </div>
 
                     <div class="form-group">
                         <label for="email">ইমেল</label>
-                        <input type="email" id="email" name="email" required autocomplete="email">
+                        <input type="email" id="email" name="email" maxlength="254" required autocomplete="email" data-disposable-error="অনুগ্রহ করে একটি স্থায়ী ইমেল ঠিকানা ব্যবহার করুন।">
                     </div>
                 </div>
 
                 <div class="form-group">
                     <label for="message">বার্তা</label>
-                    <textarea id="message" name="message" rows="6" required></textarea>
+                    <textarea id="message" name="message" rows="6" maxlength="5000" required></textarea>
                 </div>
 
                 <button type="submit" class="talk-submit">বার্তা পাঠান</button>

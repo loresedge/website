@@ -45,6 +45,7 @@
     <meta name="twitter:title" content="Contato | Lores Edge">
     <meta name="twitter:description" content="Fale com a Lores Edge para suporte, parcerias ou contato de imprensa. Preencha o formulário ou escreva diretamente para talk@loresedge.com.">
     <meta name="twitter:image" content="https://loresedge.com/images/og-cover.jpg">
+    <meta name="twitter:image:alt" content="Lores Edge">
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="../images/favicon.png">
     <!-- Google Analytics -->
@@ -108,18 +109,18 @@
                 <div class="form-row">
                     <div class="form-group">
                         <label for="name">Nome</label>
-                        <input type="text" id="name" name="name" required autocomplete="name">
+                        <input type="text" id="name" name="name" maxlength="100" required autocomplete="name">
                     </div>
 
                     <div class="form-group">
                         <label for="email">E-mail</label>
-                        <input type="email" id="email" name="email" required autocomplete="email">
+                        <input type="email" id="email" name="email" maxlength="254" required autocomplete="email" data-disposable-error="Use um e-mail permanente.">
                     </div>
                 </div>
 
                 <div class="form-group">
                     <label for="message">Mensagem</label>
-                    <textarea id="message" name="message" rows="6" required></textarea>
+                    <textarea id="message" name="message" rows="6" maxlength="5000" required></textarea>
                 </div>
 
                 <button type="submit" class="talk-submit">Enviar mensagem</button>

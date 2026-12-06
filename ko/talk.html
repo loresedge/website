@@ -60,6 +60,7 @@
     <meta name="twitter:title" content="문의 | Lores Edge">
     <meta name="twitter:description" content="지원, 제휴 또는 언론 문의를 위해 Lores Edge에 연락하세요. 양식을 작성하거나 talk@loresedge.com으로 직접 이메일을 보내주세요.">
     <meta name="twitter:image" content="https://loresedge.com/images/og-cover.jpg">
+    <meta name="twitter:image:alt" content="Lores Edge">
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="../images/favicon.png">
     <!-- Google Analytics -->
@@ -123,18 +124,18 @@
                 <div class="form-row">
                     <div class="form-group">
                         <label for="name">이름</label>
-                        <input type="text" id="name" name="name" required autocomplete="name">
+                        <input type="text" id="name" name="name" maxlength="100" required autocomplete="name">
                     </div>
 
                     <div class="form-group">
                         <label for="email">이메일</label>
-                        <input type="email" id="email" name="email" required autocomplete="email">
+                        <input type="email" id="email" name="email" maxlength="254" required autocomplete="email" data-disposable-error="영구적인 이메일 주소를 사용해 주세요.">
                     </div>
                 </div>
 
                 <div class="form-group">
                     <label for="message">메시지</label>
-                    <textarea id="message" name="message" rows="6" required></textarea>
+                    <textarea id="message" name="message" rows="6" maxlength="5000" required></textarea>
                 </div>
 
                 <button type="submit" class="talk-submit">메시지 보내기</button>

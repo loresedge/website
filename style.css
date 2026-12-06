@@ -799,6 +799,9 @@ a:focus-visible {
 
   .lang-menu ul {
     min-width: 11rem;
+    max-width: calc(100vw - 1rem);
+    inset-inline-start: auto;
+    right: 0;
   }
 }
 

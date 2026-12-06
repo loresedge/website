@@ -3,7 +3,7 @@
     "wcag_level": "AA",
     "landmarks": {
       "banner": ".site-header",
-      "main": ".hero",
+      "main": ".hero-container",
       "contentinfo": ".site-footer",
       "faq_main": ".faq-main",
       "talk_main": ".talk-main"
@@ -15,7 +15,13 @@
     "keyboard_navigation": {
       "supported": true,
       "visible_focus": true,
-      "tab_order": ["nav-links", "faq", "performance", "start", "talk"]
+      "tab_order": [
+        "language-menu",
+        "faq",
+        "performance",
+        "start",
+        "talk"
+      ]
     },
     "screen_reader": {
       "headings_structure": {
