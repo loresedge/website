@@ -901,6 +901,7 @@ a:focus-visible {
   border-radius: 14px;
   padding: var(--space-md) var(--space-md);
   margin: 0 0 var(--space-lg);
+  scroll-margin-top: 5rem;
   font-family: var(--font-body);
   font-size: 1rem;
   line-height: 1.7;
@@ -1047,6 +1048,12 @@ a:focus-visible {
 .talk-submit:focus-visible {
   outline: 2px solid var(--color-text);
   outline-offset: 3px;
+}
+
+.talk-submit.is-sending {
+  opacity: 0.6;
+  cursor: progress;
+  transform: none;
 }
 
 /* Talk page tablet */
