@@ -5,7 +5,8 @@
       "banner": ".site-header",
       "main": ".hero",
       "contentinfo": ".site-footer",
-      "faq_main": ".faq-main"
+      "faq_main": ".faq-main",
+      "talk_main": ".talk-main"
     },
     "aria_labels": {
       "navigation": "Primary navigation",

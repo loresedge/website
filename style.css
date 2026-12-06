@@ -801,3 +801,264 @@ a:focus-visible {
     min-width: 11rem;
   }
 }
+
+/* Talk page */
+
+.talk-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #000;
+}
+
+.talk-main {
+  flex: 1 0 auto;
+  width: 100%;
+}
+
+/* Banner: image only, no headline */
+
+.talk-banner {
+  position: relative;
+  height: clamp(150px, 24vh, 280px);
+  background-image: url("images/hero.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: 40% 50%;
+  background-color: #000;
+  overflow: hidden;
+}
+
+.talk-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.55) 0%,
+    rgba(0, 0, 0, 0.2) 50%,
+    rgba(0, 0, 0, 0.5) 100%
+  );
+  pointer-events: none;
+}
+
+.talk-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 60%,
+    rgba(0, 0, 0, 1) 100%
+  );
+  pointer-events: none;
+}
+
+/* Content */
+
+.talk-content {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: clamp(2rem, 5vw, 3.5rem) var(--space-md) var(--space-xl);
+}
+
+.talk-intro {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--color-text-muted);
+  text-align: center;
+  max-width: 62ch;
+  margin: 0 auto var(--space-lg);
+}
+
+.talk-intro a,
+.talk-press-text a {
+  color: var(--color-text);
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.talk-intro a:hover,
+.talk-intro a:focus-visible,
+.talk-press-text a:hover,
+.talk-press-text a:focus-visible {
+  opacity: 0.65;
+}
+
+/* Press block */
+
+.talk-press {
+  text-align: center;
+  background-color: #0b0b0b;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: var(--space-lg) var(--space-md);
+  margin: 0;
+}
+
+.talk-section-title {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.78rem;
+  line-height: 1.3;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-text);
+  margin: 0 0 var(--space-sm);
+}
+
+.talk-press-text {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--color-text-muted);
+  max-width: 52ch;
+  margin: 0 auto;
+}
+
+/* Form */
+
+.talk-form {
+  width: 100%;
+  margin: 0 0 var(--space-lg);
+  background-color: #0b0b0b;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+}
+
+.form-group {
+  margin: 0 0 var(--space-md);
+}
+
+/* Honeypot: invisible to humans, filled by bots */
+.hp-field {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.form-group label {
+  display: block;
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  margin: 0 0 0.55rem;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--color-text);
+  background-color: #000;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: rgba(255, 255, 255, 0.6);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.08);
+}
+
+.form-group textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.talk-submit {
+  width: 100%;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #000;
+  background-color: var(--color-text);
+  border: none;
+  border-radius: 10px;
+  padding: 1.05rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.talk-submit:hover {
+  background-color: rgba(255, 255, 255, 0.85);
+  transform: translateY(-1px);
+}
+
+.talk-submit:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 3px;
+}
+
+/* Talk page tablet */
+
+@media (max-width: 767px) {
+  .talk-banner {
+    height: clamp(130px, 20vh, 200px);
+    background-position: 40% center;
+  }
+
+  .talk-content {
+    padding: var(--space-lg) var(--space-md) var(--space-xl);
+  }
+
+  .talk-intro {
+    font-size: 1rem;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+
+/* Talk page small mobile */
+
+@media (max-width: 380px) {
+  .talk-banner {
+    height: 120px;
+  }
+
+  .talk-content {
+    padding: var(--space-md) var(--space-sm) var(--space-lg);
+  }
+
+  .talk-press {
+    padding: var(--space-md) var(--space-sm);
+  }
+
+  .talk-form {
+    padding: var(--space-md) var(--space-sm);
+  }
+}

@@ -6,25 +6,26 @@
 
 - [Home](https://loresedge.com/): proprietary FOREX and Gold copy trading strategy, performance-based fees and how to start.
 - [FAQ](https://loresedge.com/faq.html): copy trading fees, High-Water Mark, minimum balance, account ownership and how to stop copy trading.
+- [Talk](https://loresedge.com/talk.html): contact form, support, partnerships and press inquiries.
 
 ## Languages
 
-The site and its FAQ are available in 14 languages:
+The site, its FAQ and contact page are available in 14 languages:
 
-- [English](https://loresedge.com/) · [FAQ](https://loresedge.com/faq.html)
-- [العربية (Arabic)](https://loresedge.com/ar/) · [FAQ](https://loresedge.com/ar/faq.html)
-- [বাংলা (Bengali)](https://loresedge.com/bn/) · [FAQ](https://loresedge.com/bn/faq.html)
-- [Español (Spanish)](https://loresedge.com/es/) · [FAQ](https://loresedge.com/es/faq.html)
-- [Français (French)](https://loresedge.com/fr/) · [FAQ](https://loresedge.com/fr/faq.html)
-- [हिन्दी (Hindi)](https://loresedge.com/hi/) · [FAQ](https://loresedge.com/hi/faq.html)
-- [Bahasa Indonesia (Indonesian)](https://loresedge.com/id/) · [FAQ](https://loresedge.com/id/faq.html)
-- [Italiano (Italian)](https://loresedge.com/it/) · [FAQ](https://loresedge.com/it/faq.html)
-- [日本語 (Japanese)](https://loresedge.com/ja/) · [FAQ](https://loresedge.com/ja/faq.html)
-- [한국어 (Korean)](https://loresedge.com/ko/) · [FAQ](https://loresedge.com/ko/faq.html)
-- [Português (Portuguese)](https://loresedge.com/pt/) · [FAQ](https://loresedge.com/pt/faq.html)
-- [Русский (Russian)](https://loresedge.com/ru/) · [FAQ](https://loresedge.com/ru/faq.html)
-- [اردو (Urdu)](https://loresedge.com/ur/) · [FAQ](https://loresedge.com/ur/faq.html)
-- [中文 (Chinese)](https://loresedge.com/zh/) · [FAQ](https://loresedge.com/zh/faq.html)
+- [English](https://loresedge.com/) · [FAQ](https://loresedge.com/faq.html) · [Talk](https://loresedge.com/talk.html)
+- [العربية (Arabic)](https://loresedge.com/ar/) · [FAQ](https://loresedge.com/ar/faq.html) · [Talk](https://loresedge.com/ar/talk.html)
+- [বাংলা (Bengali)](https://loresedge.com/bn/) · [FAQ](https://loresedge.com/bn/faq.html) · [Talk](https://loresedge.com/bn/talk.html)
+- [Español (Spanish)](https://loresedge.com/es/) · [FAQ](https://loresedge.com/es/faq.html) · [Talk](https://loresedge.com/es/talk.html)
+- [Français (French)](https://loresedge.com/fr/) · [FAQ](https://loresedge.com/fr/faq.html) · [Talk](https://loresedge.com/fr/talk.html)
+- [हिन्दी (Hindi)](https://loresedge.com/hi/) · [FAQ](https://loresedge.com/hi/faq.html) · [Talk](https://loresedge.com/hi/talk.html)
+- [Bahasa Indonesia (Indonesian)](https://loresedge.com/id/) · [FAQ](https://loresedge.com/id/faq.html) · [Talk](https://loresedge.com/id/talk.html)
+- [Italiano (Italian)](https://loresedge.com/it/) · [FAQ](https://loresedge.com/it/faq.html) · [Talk](https://loresedge.com/it/talk.html)
+- [日本語 (Japanese)](https://loresedge.com/ja/) · [FAQ](https://loresedge.com/ja/faq.html) · [Talk](https://loresedge.com/ja/talk.html)
+- [한국어 (Korean)](https://loresedge.com/ko/) · [FAQ](https://loresedge.com/ko/faq.html) · [Talk](https://loresedge.com/ko/talk.html)
+- [Português (Portuguese)](https://loresedge.com/pt/) · [FAQ](https://loresedge.com/pt/faq.html) · [Talk](https://loresedge.com/pt/talk.html)
+- [Русский (Russian)](https://loresedge.com/ru/) · [FAQ](https://loresedge.com/ru/faq.html) · [Talk](https://loresedge.com/ru/talk.html)
+- [اردو (Urdu)](https://loresedge.com/ur/) · [FAQ](https://loresedge.com/ur/faq.html) · [Talk](https://loresedge.com/ur/talk.html)
+- [中文 (Chinese)](https://loresedge.com/zh/) · [FAQ](https://loresedge.com/zh/faq.html) · [Talk](https://loresedge.com/zh/talk.html)
 
 ## Key facts
 
