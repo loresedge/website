@@ -89,6 +89,11 @@
     <main class="talk-main">
         <div class="talk-banner" aria-hidden="true"></div>
         <div class="talk-content">
+            <div class="talk-success" id="sent" role="status">
+                <strong>Message sent.</strong>
+                Thank you for reaching out. We'll get back to you shortly.
+            </div>
+
             <h1 class="sr-only">Talk to Lores Edge</h1>
             <p class="talk-intro">
                 Have a question, need support, or interested in partnering with us? We'd love to hear from you.
@@ -98,7 +103,7 @@
             </p>
 
             <form class="talk-form" action="https://script.google.com/macros/s/AKfycbzH1xNm0uuMtdq71JysXPQizY9UvK5-HqFnc9NF_PDVUb5H0tmKakRvKdrrdeP8tUvD/exec" method="POST">
-                <input type="hidden" name="_next" value="https://loresedge.com/talk.html?success=1">
+                <input type="hidden" name="_next" value="https://loresedge.com/talk.html#sent">
                 <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
 
                 <div class="form-row">

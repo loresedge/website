@@ -90,13 +90,18 @@
     <main class="talk-main">
         <div class="talk-banner" aria-hidden="true"></div>
         <div class="talk-content">
+            <div class="talk-success" id="sent" role="status">
+                <strong>Сообщение отправлено.</strong>
+                Спасибо за обращение. Мы ответим вам в ближайшее время.
+            </div>
+
             <h1 class="sr-only">Связаться с Lores Edge</h1>
             <p class="talk-intro">
                 Есть вопрос, нужна поддержка или хотите сотрудничать с нами? Мы будем рады услышать вас. Просто заполните форму ниже или напишите нам напрямую на <a href="mailto:talk@loresedge.com?subject=Lores%20Edge%20-%20Email%20Support">talk@loresedge.com</a>. Будем рады связаться с вами.
             </p>
 
             <form class="talk-form" action="https://script.google.com/macros/s/AKfycbzH1xNm0uuMtdq71JysXPQizY9UvK5-HqFnc9NF_PDVUb5H0tmKakRvKdrrdeP8tUvD/exec" method="POST">
-                <input type="hidden" name="_next" value="https://loresedge.com/ru/talk.html?success=1">
+                <input type="hidden" name="_next" value="https://loresedge.com/ru/talk.html#sent">
                 <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
 
                 <div class="form-row">

@@ -109,13 +109,18 @@
     <main class="talk-main">
         <div class="talk-banner" aria-hidden="true"></div>
         <div class="talk-content">
+            <div class="talk-success" id="sent" role="status">
+                <strong>বার্তা পাঠানো হয়েছে।</strong>
+                যোগাযোগ করার জন্য ধন্যবাদ। আমরা শীঘ্রই আপনার সাথে যোগাযোগ করব।
+            </div>
+
             <h1 class="sr-only">Lores Edge-এর সাথে কথা বলুন</h1>
             <p class="talk-intro">
                 কোনো প্রশ্ন আছে, সহায়তা প্রয়োজন, বা আমাদের সাথে অংশীদারিত্বে আগ্রহী? আমরা আপনার কথা শুনতে চাই। শুধু নিচের যোগাযোগ ফর্মটি পূরণ করুন বা সরাসরি <a href="mailto:talk@loresedge.com?subject=Lores%20Edge%20-%20Email%20Support">talk@loresedge.com</a>-এ আমাদের সাথে যোগাযোগ করুন। আপনার সাথে যুক্ত হওয়ার অপেক্ষায় আছি।
             </p>
 
             <form class="talk-form" action="https://script.google.com/macros/s/AKfycbzH1xNm0uuMtdq71JysXPQizY9UvK5-HqFnc9NF_PDVUb5H0tmKakRvKdrrdeP8tUvD/exec" method="POST">
-                <input type="hidden" name="_next" value="https://loresedge.com/bn/talk.html?success=1">
+                <input type="hidden" name="_next" value="https://loresedge.com/bn/talk.html#sent">
                 <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
 
                 <div class="form-row">

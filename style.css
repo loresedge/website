@@ -887,6 +887,34 @@ a:focus-visible {
   opacity: 0.65;
 }
 
+/* Success confirmation: shown only when the page is opened as ...#sent */
+
+.talk-success {
+  display: none;
+}
+
+.talk-success:target {
+  display: block;
+  text-align: center;
+  background-color: #0b0b0b;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 14px;
+  padding: var(--space-md) var(--space-md);
+  margin: 0 0 var(--space-lg);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--color-text-muted);
+}
+
+.talk-success strong {
+  display: block;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--color-text);
+  margin-bottom: 0.35rem;
+}
+
 /* Press block */
 
 .talk-press {
