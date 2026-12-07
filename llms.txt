@@ -50,7 +50,7 @@ The site, its FAQ and contact page are available in 14 languages:
 
 - Support: talk@loresedge.com
 - Press: press@loresedge.com
-- Performance: https://showmytrades.com/account/lores-edge
+- Performance: https://showmytrades.com/account/loresedge
 - Open an account (Global Prime): https://api.fmgppartners.com/api/v1/unique-visits?refcode=103659
 - Sitemap: https://loresedge.com/sitemap.xml
 
