@@ -435,6 +435,10 @@ body {
   margin: 0 auto;
 }
 
+.legal + .legal {
+  margin-top: var(--space-sm);
+}
+
 /* Tablet */
 
 @media (max-width: 1023px) and (min-width: 768px) {
