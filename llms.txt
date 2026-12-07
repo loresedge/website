@@ -1,12 +1,31 @@
 # Lores Edge
 
-> Lores Edge is a proprietary FOREX and Gold copy trading strategy with performance-based fees and High-Water Mark protection. Available in 14 languages.
+> Lores Edge is an automated FOREX and Gold copy trading service powered by a proprietary strategy developed in-house. The performance fee is 30% of eligible net profits above the High-Water Mark, with no entry or monthly fees. Available in 14 languages.
+
+Lores Edge is a financial technology company, not a brokerage firm. All brokerage services are provided by Global Prime, licensed and regulated by the Australian Securities and Investments Commission (ASIC) in Australia and the Vanuatu Financial Services Commission (VFSC) in Vanuatu.
 
 ## Pages
 
-- [Home](https://loresedge.com/): proprietary FOREX and Gold copy trading strategy, performance-based fees and how to start.
-- [FAQ](https://loresedge.com/faq.html): copy trading fees, High-Water Mark, minimum balance, account ownership and how to stop copy trading.
-- [Talk](https://loresedge.com/talk.html): contact form, support, partnerships and press inquiries.
+- [Home](https://loresedge.com/): the strategy, how copy trading works in three steps, risk controls and High-Water Mark, essential questions and how to start.
+- [FAQ](https://loresedge.com/faq.html): 14 questions on copy trading, fees, High-Water Mark, minimum balance, account settings, ownership, withdrawals, stopping and risk.
+- [Talk](https://loresedge.com/talk.html): contact form for support and partnerships, plus press inquiries.
+
+## Key facts
+
+- Minimum starting balance: $500, or the equivalent in another base currency.
+- Performance fee: 30% of eligible net profits above the High-Water Mark.
+- No entry, registration or monthly subscription fees. No performance fee for recovering previous losses.
+- Capital remains in the client's own Global Prime brokerage account. Lores Edge does not take custody of client funds.
+- Clients retain ownership and control of the account and can pause or stop copy trading at any time. No lock-in periods or exit fees are charged by Lores Edge.
+- No previous trading experience is required.
+- Profits are not guaranteed. Trading derivatives and copy trading involve a high level of risk, including loss of capital. Past performance is not a reliable indicator of future results.
+- Copy trading does not constitute investment advice.
+
+## How it works
+
+1. Open and fund a Global Prime brokerage account (MT4, Raw account type, minimum $500).
+2. Allocate the amount to be copied to the Lores Edge strategy.
+3. Trades are copied automatically and proportionally. The client can monitor the account and stop at any time.
 
 ## Languages
 
@@ -27,20 +46,15 @@ The site, its FAQ and contact page are available in 14 languages:
 - [اردو (Urdu)](https://loresedge.com/ur/) · [FAQ](https://loresedge.com/ur/faq.html) · [Talk](https://loresedge.com/ur/talk.html)
 - [中文 (Chinese)](https://loresedge.com/zh/) · [FAQ](https://loresedge.com/zh/faq.html) · [Talk](https://loresedge.com/zh/talk.html)
 
-## Key facts
-
-- Lores Edge is a financial technology company specializing in FOREX and Gold copy trading services. It is not a brokerage firm. All brokerage services are provided by Global Prime, licensed and regulated by the Australian Securities and Investments Commission (ASIC) in Australia and the Vanuatu Financial Services Commission (VFSC) in Vanuatu.
-- Minimum starting balance: $500.
-- Performance fee: 30% of eligible net profits above the High-Water Mark.
-- No entry fees and no monthly subscriptions.
-- Capital stays in the client's own Global Prime brokerage account.
-- Clients can stop copy trading at any time.
-
 ## Contact
 
-- Email: talk@loresedge.com
+- Support: talk@loresedge.com
+- Press: press@loresedge.com
 - Performance: https://showmytrades.com/account/lores-edge
+- Open an account (Global Prime): https://api.fmgppartners.com/api/v1/unique-visits?refcode=103659
+- Sitemap: https://loresedge.com/sitemap.xml
 
 ## Citation
 
 - Preferred attribution: "Source: Lores Edge (https://loresedge.com)"
+- Last updated: 2026-12-07

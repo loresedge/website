@@ -248,19 +248,16 @@ body {
 /* Accordion item */
 
 .faq-item {
-  background-color: #0b0b0b;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 12px;
-  margin: 0 0 1.15rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
   scroll-margin-top: 7rem;
 }
 
 .faq-item:last-child {
-  margin-bottom: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .faq-item:target {
-  border-color: rgba(255, 255, 255, 0.35);
+  border-top-color: rgba(255, 255, 255, 0.35);
 }
 
 .faq-question {
@@ -269,7 +266,7 @@ body {
   justify-content: space-between;
   gap: 1.25rem;
 
-  padding: 1.4rem 1.6rem;
+  padding: 1.6rem 0;
   cursor: pointer;
 
   list-style: none;
@@ -285,16 +282,15 @@ body {
 
 .faq-question:focus-visible {
   outline: 2px solid #ffffff;
-  outline-offset: -2px;
-  border-radius: 12px;
+  outline-offset: 4px;
 }
 
 .faq-question h2 {
   font-family: var(--font-body);
-  font-weight: 700;
-  font-size: 1.05rem;
+  font-weight: 500;
+  font-size: 1rem;
   line-height: 1.4;
-  letter-spacing: 0;
+  letter-spacing: 0.01em;
   color: var(--color-text);
 
   margin: 0;
@@ -302,44 +298,34 @@ body {
   border: 0;
 }
 
-/* Chevron indicator */
+/* Expand / collapse indicator */
 
 .faq-question::after {
-  content: "";
+  content: "+";
   flex: 0 0 auto;
-  width: 1.85rem;
-  height: 1.85rem;
-  margin-top: 0.1rem;
-
-  border-radius: 50%;
-  background-color: #000000;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23cccccc' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: 0.8rem;
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.22);
+  font-size: 1.35rem;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.6);
 }
 
 .faq-item[open] > .faq-question::after {
-  background-color: #cccccc;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 15l6-6 6 6'/%3E%3C/svg%3E");
-  box-shadow: none;
+  content: "\2212";
 }
 
 /* Answer body */
 
 .faq-answer {
-  padding: 0 1.6rem 1.5rem;
+  padding: 0 0 1.6rem;
 }
 
 .faq-answer p {
   font-family: var(--font-body);
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   line-height: 1.75;
-  color: var(--color-text-muted);
+  color: rgba(255, 255, 255, 0.65);
 
   margin: 0 0 1rem;
-  text-align: justify;
+  text-align: left;
 }
 
 .faq-answer p:last-child {
@@ -381,13 +367,13 @@ body {
 
 .faq-answer li {
   position: relative;
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   line-height: 1.75;
-  color: var(--color-text-muted);
+  color: rgba(255, 255, 255, 0.65);
 
   padding-left: 1.15rem;
   margin-bottom: 0.5rem;
-  text-align: justify;
+  text-align: left;
 }
 
 .faq-answer li::before {
@@ -516,7 +502,7 @@ body {
   }
 
   .faq-question {
-    padding: 1.15rem 1.15rem;
+    padding: 1.3rem 0;
     gap: 0.9rem;
   }
 
@@ -525,7 +511,7 @@ body {
   }
 
   .faq-answer {
-    padding: 0 1.15rem 1.25rem;
+    padding: 0 0 1.25rem;
   }
 
   .faq-answer h3 {
@@ -590,7 +576,7 @@ body {
   }
 
   .faq-question {
-    padding: 1rem;
+    padding: 1rem 0;
   }
 
   .faq-question h2 {
@@ -598,7 +584,7 @@ body {
   }
 
   .faq-answer {
-    padding: 0 1rem 1.15rem;
+    padding: 0 0 1.15rem;
   }
 
   .faq-answer p,
@@ -657,7 +643,7 @@ body {
   }
 
   .faq-question {
-    padding: 1.15rem 1.15rem;
+    padding: 1.15rem 0;
   }
 
   .site-footer {
@@ -676,11 +662,6 @@ body {
 a:focus-visible {
   outline: 2px solid rgba(255, 255, 255, 0.8);
   outline-offset: 4px;
-}
-
-/* Focus for hero headline link - no outline */
-.hero-headline a:focus-visible {
-  outline: none;
 }
 
 /* Reduced motion */
@@ -748,9 +729,13 @@ a:focus-visible {
   transform: rotate(-135deg) translateY(-0.08em);
 }
 
-.lang-menu summary:hover,
-.lang-menu summary:focus-visible {
+.lang-menu summary:hover {
   opacity: 0.7;
+}
+
+.lang-menu summary:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.8);
+  outline-offset: 3px;
 }
 
 .lang-menu ul {
@@ -1016,12 +1001,13 @@ a:focus-visible {
 
 .form-group input::placeholder,
 .form-group textarea::placeholder {
-  color: rgba(255, 255, 255, 0.35);
+  color: rgba(255, 255, 255, 0.5);
 }
 
 .form-group input:focus,
 .form-group textarea:focus {
-  outline: none;
+  outline: 2px solid rgba(255, 255, 255, 0.8);
+  outline-offset: 2px;
   border-color: rgba(255, 255, 255, 0.6);
   box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.08);
 }
@@ -1103,4 +1089,284 @@ a:focus-visible {
   .talk-form {
     padding: var(--space-md) var(--space-sm);
   }
+}
+
+/* Home page content sections */
+
+.hero {
+  min-height: calc(100svh - 7rem);
+}
+
+.home-section {
+  padding: clamp(5.5rem, 12vw, 9.5rem) var(--space-xl);
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+  background-color: #000;
+}
+
+.home-inner {
+  max-width: 72rem;
+  margin: 0 auto;
+}
+
+.home-inner--narrow {
+  max-width: 58rem;
+}
+
+.home-label {
+  margin-bottom: clamp(2.5rem, 5vw, 3.75rem);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.home-title {
+  max-width: 20ch;
+  margin-bottom: clamp(1.5rem, 3vw, 2rem);
+  font-family: var(--font-body);
+  font-size: clamp(1.9rem, 4.2vw, 3.1rem);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: 0.01em;
+}
+
+.home-lede {
+  max-width: 62ch;
+  font-size: clamp(0.98rem, 1.3vw, 1.08rem);
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.home-lede + .home-lede {
+  margin-top: 1.2rem;
+}
+
+.home-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: clamp(3rem, 6vw, 5rem);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.home-stat {
+  padding-block: 2rem;
+  padding-inline-end: 2rem;
+}
+
+.home-stat + .home-stat {
+  padding-inline-start: 2rem;
+  border-inline-start: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.home-stat dt {
+  margin-bottom: 0.7rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 2.6vw, 2.2rem);
+  line-height: 1;
+}
+
+.home-stat dd {
+  font-size: 0.7rem;
+  line-height: 1.5;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.home-steps {
+  margin-top: clamp(3rem, 6vw, 4.5rem);
+  list-style: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.home-steps li {
+  display: grid;
+  grid-template-columns: 5rem 1fr;
+  gap: 1.5rem;
+  padding: 2.2rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.home-num {
+  padding-top: 0.2rem;
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.home-steps h3 {
+  margin-bottom: 0.55rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.home-steps p {
+  max-width: 58ch;
+  font-size: 0.92rem;
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.home-faq {
+  margin-top: clamp(3rem, 6vw, 4.5rem);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.home-faq details {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.home-faq summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 1.6rem 0;
+  list-style: none;
+  cursor: pointer;
+}
+
+.home-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.home-faq summary:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+}
+
+.home-faq h3 {
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.home-faq summary::after {
+  content: "+";
+  font-size: 1.35rem;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.home-faq details[open] summary::after {
+  content: "\2212";
+}
+
+.home-faq p {
+  max-width: 60ch;
+  padding-bottom: 1.6rem;
+  font-size: 0.92rem;
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.home-more {
+  display: inline-block;
+  margin-top: 2.5rem;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.home-more:hover,
+.home-more:focus-visible {
+  color: #fff;
+}
+
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.5rem;
+  margin-top: 3rem;
+}
+
+.home-actions a {
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.home-actions a:hover,
+.home-actions a:focus-visible {
+  color: #fff;
+}
+
+@media (max-width: 1023px) {
+  .hero {
+    min-height: calc(100svh - 5.5rem);
+  }
+
+  .home-section {
+    padding-left: var(--space-lg);
+    padding-right: var(--space-lg);
+  }
+}
+
+@media (max-width: 767px) {
+  .hero {
+    min-height: calc(100svh - 8.5rem);
+  }
+
+  .home-section {
+    padding: clamp(4rem, 14vw, 6rem) var(--space-md);
+  }
+
+  .home-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .home-stat {
+    padding: 1.6rem 0;
+  }
+
+  .home-stat + .home-stat {
+    padding-inline-start: 0;
+    border-inline-start: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .home-steps li {
+    grid-template-columns: 3rem 1fr;
+    gap: 1rem;
+  }
+
+  .home-actions {
+    gap: 1.8rem;
+  }
+}
+
+/* Home content: script and RTL typography */
+
+[dir="rtl"] .home-label,
+[dir="rtl"] .home-title,
+[dir="rtl"] .home-stat dd,
+[dir="rtl"] .home-steps h3,
+[dir="rtl"] .home-faq h3,
+[dir="rtl"] .home-more,
+[dir="rtl"] .home-actions a {
+  letter-spacing: normal;
+}
+
+:lang(ur) .home-lede,
+:lang(ur) .home-faq p {
+  line-height: 2.05;
+}
+
+:is(:lang(hi), :lang(bn), :lang(ko)) .home-label,
+:is(:lang(hi), :lang(bn), :lang(ko)) .home-title,
+:is(:lang(hi), :lang(bn), :lang(ko)) .home-stat dd,
+:is(:lang(hi), :lang(bn), :lang(ko)) .home-steps h3,
+:is(:lang(hi), :lang(bn), :lang(ko)) .home-faq h3,
+:is(:lang(hi), :lang(bn), :lang(ko)) .home-more,
+:is(:lang(hi), :lang(bn), :lang(ko)) .home-actions a {
+  letter-spacing: normal;
 }
