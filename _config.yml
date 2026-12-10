@@ -1,0 +1,4 @@
+# Ensures GitHub Pages' Jekyll publishes .well-known/
+# (hidden directories are excluded by default)
+include:
+  - .well-known
