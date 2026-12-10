@@ -37,9 +37,18 @@
     });
   }
 
+  var honeypot = form.querySelector('.hp-field');
+
   form.addEventListener('submit', function (event) {
     if (sending) {
       event.preventDefault();
+      return;
+    }
+
+    // Honeypot filled = bot. Pretend success, send nothing.
+    if (honeypot && honeypot.value) {
+      event.preventDefault();
+      showSent();
       return;
     }
 
