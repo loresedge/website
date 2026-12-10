@@ -1,0 +1,4 @@
+Contact: mailto:talk@loresedge.com
+Expires: 2027-12-10T23:59:59Z
+Preferred-Languages: en, pt, es
+Canonical: https://loresedge.com/.well-known/security.txt
