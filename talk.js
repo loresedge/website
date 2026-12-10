@@ -17,6 +17,7 @@
   var button = form.querySelector('.talk-submit');
   var email = form.querySelector('#email');
   var sending = false;
+  var loadTime = Date.now();
 
   // Common disposable/temporary email providers.
   var DISPOSABLE = (
@@ -47,6 +48,13 @@
 
     // Honeypot filled = bot. Pretend success, send nothing.
     if (honeypot && honeypot.value) {
+      event.preventDefault();
+      showSent();
+      return;
+    }
+
+    // Submitted <2s after load = bot. Pretend success, send nothing.
+    if (Date.now() - loadTime < 2000) {
       event.preventDefault();
       showSent();
       return;
